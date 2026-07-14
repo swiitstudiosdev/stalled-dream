@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stalled Dream - Culinary Excellence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-loader" id="page-loader">
+        <div class="loader-circle"></div>
+        <p>Loading Swiit Studios's demo...</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">Stalled Dream</div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#order" class="nav-link">Order</a></li>
+                <li><a href="#reserve" class="nav-link">Reserve</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Stalled Dream</h1>
+            <p>My first portfolio project</p>
+            <button class="cta-btn">Reserve a Table</button>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Signature Dishes</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="dish-image">🍖</div>
+                    <h3>Grilled Perfection</h3>
+                    <p>Premium cuts grilled to perfection with house spices</p>
+                    <span class="price">$24.99</span>
+                </div>
+                <div class="menu-item">
+                    <div class="dish-image">🍝</div>
+                    <h3>Handmade Pasta</h3>
+                    <p>Fresh pasta made daily with authentic Italian sauce</p>
+                    <span class="price">$18.99</span>
+                </div>
+                <div class="menu-item">
+                    <div class="dish-image">🐟</div>
+                    <h3>Fresh Seafood</h3>
+                    <p>Daily catch prepared with tropical seasonings</p>
+                    <span class="price">$26.99</span>
+                </div>
+                <div class="menu-item">
+                    <div class="dish-image">🥗</div>
+                    <h3>Garden Fresh Salad</h3>
+                    <p>Organic greens with house vinaigrette</p>
+                    <span class="price">$12.99</span>
+                </div>
+                <div class="menu-item">
+                    <div class="dish-image">🍰</div>
+                    <h3>Decadent Desserts</h3>
+                    <p>Homemade treats to end your meal perfectly</p>
+                    <span class="price">$8.99</span>
+                </div>
+                <div class="menu-item">
+                    <div class="dish-image">🍷</div>
+                    <h3>Fine Wines</h3>
+                    <p>Curated selection of wines from around the world</p>
+                    <span class="price">From $15</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order">
+        <div class="container">
+            <h2>Place Your Order</h2>
+            <div class="order-wrapper">
+                <div class="order-items">
+                    <div class="order-item" data-item="Grilled Perfection" data-price="24.99">
+                        <div class="item-info">
+                            <div class="dish-emoji">🍖</div>
+                            <div class="item-details">
+                                <h3>Grilled Perfection</h3>
+                                <p>Premium cuts grilled to perfection</p>
+                                <span class="item-price">$24.99</span>
+                            </div>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus">−</button>
+                            <input type="number" class="qty-input" value="0" min="0">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="order-item" data-item="Handmade Pasta" data-price="18.99">
+                        <div class="item-info">
+                            <div class="dish-emoji">🍝</div>
+                            <div class="item-details">
+                                <h3>Handmade Pasta</h3>
+                                <p>Fresh pasta with authentic Italian sauce</p>
+                                <span class="item-price">$18.99</span>
+                            </div>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus">−</button>
+                            <input type="number" class="qty-input" value="0" min="0">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="order-item" data-item="Fresh Seafood" data-price="26.99">
+                        <div class="item-info">
+                            <div class="dish-emoji">🐟</div>
+                            <div class="item-details">
+                                <h3>Fresh Seafood</h3>
+                                <p>Daily catch with tropical seasonings</p>
+                                <span class="item-price">$26.99</span>
+                            </div>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus">−</button>
+                            <input type="number" class="qty-input" value="0" min="0">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="order-item" data-item="Garden Fresh Salad" data-price="12.99">
+                        <div class="item-info">
+                            <div class="dish-emoji">🥗</div>
+                            <div class="item-details">
+                                <h3>Garden Fresh Salad</h3>
+                                <p>Organic greens with house vinaigrette</p>
+                                <span class="item-price">$12.99</span>
+                            </div>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus">−</button>
+                            <input type="number" class="qty-input" value="0" min="0">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="order-item" data-item="Decadent Desserts" data-price="8.99">
+                        <div class="item-info">
+                            <div class="dish-emoji">🍰</div>
+                            <div class="item-details">
+                                <h3>Decadent Desserts</h3>
+                                <p>Homemade treats to end your meal</p>
+                                <span class="item-price">$8.99</span>
+                            </div>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus">−</button>
+                            <input type="number" class="qty-input" value="0" min="0">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="order-item" data-item="Fine Wines" data-price="15.00">
+                        <div class="item-info">
+                            <div class="dish-emoji">🍷</div>
+                            <div class="item-details">
+                                <h3>Fine Wines</h3>
+                                <p>Curated selection from around the world</p>
+                                <span class="item-price">From $15.00</span>
+                            </div>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus">−</button>
+                            <input type="number" class="qty-input" value="0" min="0">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-extras">
+                    <h3>Optional Extras</h3>
+                    <div class="extras-grid">
+                        <label class="extra-option">
+                            <input type="checkbox" class="extra-checkbox" data-extra="Garlic Bread" data-price="4.50">
+                            Garlic Bread +$4.50
+                        </label>
+                        <label class="extra-option">
+                            <input type="checkbox" class="extra-checkbox" data-extra="Extra Sauce" data-price="1.75">
+                            Extra Sauce +$1.75
+                        </label>
+                        <label class="extra-option">
+                            <input type="checkbox" class="extra-checkbox" data-extra="Side Salad" data-price="5.25">
+                            Side Salad +$5.25
+                        </label>
+                        <label class="extra-option">
+                            <input type="checkbox" class="extra-checkbox" data-extra="Add Dessert" data-price="6.00">
+                            Add Dessert +$6.00
+                        </label>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div id="cart-items" class="cart-items">
+                        <p class="empty-cart">Your cart is empty</p>
+                    </div>
+                    <div class="order-totals">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Tax (8%):</span>
+                            <span id="tax">$0.00</span>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Total:</span>
+                            <span id="total">$0.00</span>
+                        </div>
+                    </div>
+                    <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserve Table Section -->
+    <section id="reserve" class="reserve">
+        <div class="container">
+            <h2>Reserve Your Table</h2>
+            <div class="reserve-wrapper">
+                <form id="reservation-form" class="reservation-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(233) 123-456-789">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8 Guests</option>
+                                <option value="9">9 Guests</option>
+                                <option value="10">10+ Guests</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="occasion">Occasion</label>
+                        <select id="occasion" name="occasion">
+                            <option value="">Select an occasion (optional)</option>
+                            <option value="birthday">Birthday</option>
+                            <option value="anniversary">Anniversary</option>
+                            <option value="engagement">Engagement</option>
+                            <option value="business">Business Meeting</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special-requests">Special Requests</label>
+                        <textarea id="special-requests" name="special-requests"
+                            placeholder="Any dietary restrictions, seating preferences, or special requests?"
+                            rows="4"></textarea>
+                    </div>
+
+                    <button type="submit" class="reserve-btn">Confirm Reservation</button>
+                </form>
+
+                <div class="reserve-info">
+                    <h3>Restaurant Info</h3>
+                    <div class="info-item">
+                        <h4>📍 Location</h4>
+                        <p>123 Culinary Lane<br>Flavor City, FC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📞 Phone</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>⏰ Hours</h4>
+                        <p>Mon-Thu: 5PM - 11PM<br>Fri-Sat: 5PM - 12AM<br>Sun: 5PM - 10PM</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>👥 Availability</h4>
+                        <p>Capacity: 100 guests<br>Private events available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Stalled Dream</h2>
+                <p>Every developer has projects that mark a chapter in their journey. Stalled Dream is one of mine.
+                    Originally inspired by a real idea, it has become a front-end practice project focused on building a
+                    modern catering website while strengthening my HTML, CSS, and JavaScript skills.</p>
+                <ul class="features">
+                    <li>✓ Responsive catering website built with HTML, CSS & JavaScript</li>
+                    <li>✓ Interactive menu and add-to-cart functionality</li>
+                    <li>✓ Reservation form and event planning interface</li>
+                    <li>✓ Created as a front-end practice project for my developer portfolio</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h3>📍 Location</h3>
+                    <p>123 Culinary Lane<br>Accra</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📞 Phone</h3>
+                    <p>(233) 123-456-789</p>
+                </div>
+                <div class="contact-item">
+                    <h3>⏰ Hours</h3>
+                    <p>Mon-Thu: 5PM - 11PM<br>Fri-Sat: 5PM - 12AM<br>Sun: 5PM - 10PM</p>
+                </div>
+                <div class="contact-item">
+                    <h3>✉️ Email</h3>
+                    <p>swiitstudios@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Sweet Studios. Designed and developed by Sweet Studios.</p>
+            <div class="social-links">
+                <a href="https://github.com/swiitstudiosdev">GitHub</a>
+                <a href="https://www.youtube.com/@SweetStudiosdev">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
